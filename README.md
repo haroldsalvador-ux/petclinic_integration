@@ -56,8 +56,11 @@ Ejecución verde:
 
 
 # Conflictos resueltos
+
 |Integrante |	Archivo en conflicto |	Descripción del conflicto y resolución
 |---|---|
-| Gabriel Haro Vargas |	—	 | Primero en mergear, sin conflictos |
-| Harold Santibañez |   |	  |
-| Sayuri Travezaño |   |	  |
+| Gabriel Haro Vargas |	No hay archivo | Primero en mergear, sin conflictos |
+| Harold Santibañez |	No hay archivo | - |
+| Sayuri Travezaño |	No hay archivo | - |
+
+---
