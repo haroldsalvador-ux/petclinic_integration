@@ -39,19 +39,15 @@ Implementó `VetService` y `VetServiceImpl` usando `JdbcTemplate` para operar di
 - `testAssignDuplicate_ShouldFail` — re-asignar la misma PK compuesta `(vet_id, specialty_id)` lanza `DataIntegrityViolationException`.
 
 **Git log:**
-
-_(insertar captura de `git log --all --graph --oneline`)_
+Se uso el siguiente comando: git log --all --graph --oneline .
 
 **Ejecución verde:**
-
-_(insertar captura de `./mvnw clean test "-Dspring.profiles.active=h2"` con BUILD SUCCESS)_
+Se uso el siguiente comando: ./mvnw clean test "-Dspring.profiles.active=h2"` con BUILD SUCCESS.
 
 ---
 
 ### Harold Santibañez
 **Asignación B — Consultas (vet_specialties)**
-
-_(completar descripción)_
 
 - `testFindSpecialtiesByVet` — `findSpecialtiesByVet(3)` devuelve las 2 especialidades semilla (surgery, dentistry).
 - `testFindVetsBySpecialty` — `findVetsBySpecialty(1)` (radiology) devuelve los vets 2 y 5.
@@ -59,18 +55,12 @@ _(completar descripción)_
 
 **Git log:**
 
-_(insertar captura de `git log --all --graph --oneline`)_
-
 **Ejecución verde:**
-
-_(insertar captura de `./mvnw clean test "-Dspring.profiles.active=h2"` con BUILD SUCCESS)_
 
 ---
 
 ### Sayuri Travezaño
 **Asignación C — Especialidad principal (is_primary)**
-
-_(completar descripción)_
 
 - `testSetPrimarySpecialty` — marca `is_primary=true` y verifica persistencia.
 - `testSetPrimarySpecialty_OnlyOnePrimary` — al marcar una nueva principal, las demás del vet quedan en `false`.
@@ -78,11 +68,7 @@ _(completar descripción)_
 
 **Git log:**
 
-_(insertar captura de `git log --all --graph --oneline`)_
-
 **Ejecución verde:**
-
-_(insertar captura de `./mvnw clean test "-Dspring.profiles.active=h2"` con BUILD SUCCESS)_
 
 ---
 
